@@ -14,6 +14,13 @@ navLinks.forEach((link) => {
   });
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    navigation.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+  }
+});
+
 const sections = [...document.querySelectorAll("main section[id]")];
 
 const sectionObserver = new IntersectionObserver(

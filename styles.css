@@ -69,6 +69,9 @@ a {
 }
 
 .site-header {
+  position: sticky;
+  z-index: 30;
+  top: 0;
   height: 92px;
   width: min(1180px, calc(100% - 48px));
   margin: 0 auto;
@@ -76,6 +79,12 @@ a {
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--line);
+  background: rgba(251, 250, 245, 0.92);
+  backdrop-filter: blur(14px);
+}
+
+section[id] {
+  scroll-margin-top: 24px;
 }
 
 .brand {
@@ -104,14 +113,35 @@ a {
 
 .site-nav {
   display: flex;
-  gap: 34px;
+  align-items: center;
+  gap: 20px;
 }
 
 .nav-link {
   position: relative;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
+}
+
+.nav-cta {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  margin-left: 4px;
+  border-radius: 4px;
+  color: white;
+  background: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.nav-cta:hover {
+  background: var(--green);
+  transform: translateY(-1px);
 }
 
 .nav-link::after {
@@ -403,6 +433,162 @@ a {
   line-height: 1.35;
 }
 
+.experience-grid {
+  margin-top: 54px;
+  border-top: 1px solid var(--line);
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 24px;
+  align-items: start;
+  padding: 34px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.experience-item > span {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.experience-item h3 {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: 24px;
+}
+
+.experience-item p {
+  max-width: 650px;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 54px;
+}
+
+.project-card {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.48);
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.project-card:hover {
+  border-color: rgba(29, 107, 80, 0.45);
+  transform: translateY(-4px);
+}
+
+.project-number {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.project-card p {
+  margin: 0 0 10px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 23px;
+  line-height: 1.35;
+}
+
+.certification-panel {
+  min-height: 150px;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-top: 54px;
+  padding: 34px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--green-light);
+}
+
+.certification-panel .status-dot {
+  margin-top: 8px;
+  flex: 0 0 auto;
+}
+
+.certification-panel h3 {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 24px;
+}
+
+.certification-panel p {
+  max-width: 700px;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.contact {
+  padding-bottom: 110px;
+}
+
+.contact-card {
+  padding: clamp(42px, 7vw, 82px);
+  border-radius: 12px;
+  color: white;
+  background: var(--ink);
+}
+
+.contact-card .eyebrow {
+  color: #a8c2b2;
+}
+
+.contact-card .eyebrow span {
+  background: #a8c2b2;
+}
+
+.contact-card h2 {
+  max-width: 780px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.contact-card h2 strong {
+  color: #9ec5a9;
+}
+
+.contact-card > p:not(.eyebrow) {
+  max-width: 580px;
+  margin: 24px 0 32px;
+  color: #c2cec7;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.contact-card .button-primary {
+  border-color: #dfe8e1;
+  color: var(--ink);
+  background: #dfe8e1;
+}
+
 footer {
   min-height: 150px;
   display: flex;
@@ -452,6 +638,7 @@ footer .brand-mark {
     right: 24px;
     display: none;
     flex-direction: column;
+    align-items: stretch;
     gap: 0;
     padding: 12px;
     border: 1px solid var(--line);
@@ -466,6 +653,11 @@ footer .brand-mark {
 
   .nav-link {
     padding: 14px;
+  }
+
+  .nav-cta {
+    justify-content: center;
+    margin: 8px 0 0;
   }
 
   .nav-link::after {
@@ -497,6 +689,14 @@ footer .brand-mark {
 
   .focus-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    min-height: 220px;
   }
 }
 
