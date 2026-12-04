@@ -5,20 +5,28 @@ PROFILE
 AI Engineer passionate about developing intelligent software solutions that address real-world challenges. Builds software solutions, explores artificial intelligence, and develops applications that transform ideas into practical technology.
 
 PROFESSIONAL EXPERIENCE
-- Audio annotation
-- Transcription
-- Linguistic evaluation
 
-PROFESSIONAL FOCUS
-- Artificial Intelligence Engineering
-- Software Development
-- Python Programming
-- Go Programming
-- Backend Engineering
-- REST API Development
-- Database Management
-- AI-powered Applications
-- Problem Solving
+APPEN | Search Evaluator | 2020
+- Search result evaluation
+- Search relevance assessment
+- Quality evaluation
+- Following project guidelines
+
+LIONBRIDGE / TELUS INTERNATIONAL | Linguistic Annotator | May 2021 – July 2022
+- Linguistic data annotation
+- Language quality assessment
+- Reviewing language datasets
+- Maintaining annotation accuracy
+- Following quality guidelines
+
+TECHNICAL SKILLS
+
+Programming Languages: Python, Go
+Backend Development: REST APIs, HTTP Handlers, CRUD Operations, Backend Architecture
+Database Technologies: PostgreSQL, SQL, Database Integration
+Software Engineering: Git, GitHub, Debugging, Testing, Problem Solving
+Artificial Intelligence: AI Engineering Fundamentals, AI-powered Applications, Natural Language Processing Fundamentals, Speech and Language Technologies
+Other Technical Interests: Cloud Computing, DevOps, Automation
 
 INTERESTS
 Artificial intelligence, software engineering, backend development, automation, and scalable applications.
