@@ -4,6 +4,11 @@ AI Engineer | Software Developer | Problem Solver
 PROFILE
 AI Engineer passionate about developing intelligent software solutions that address real-world challenges. Builds software solutions, explores artificial intelligence, and develops applications that transform ideas into practical technology.
 
+PROFESSIONAL EXPERIENCE
+- Audio annotation
+- Transcription
+- Linguistic evaluation
+
 PROFESSIONAL FOCUS
 - Artificial Intelligence Engineering
 - Software Development

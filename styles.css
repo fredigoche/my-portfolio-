@@ -595,6 +595,49 @@ section[id] {
   margin: 0;
 }
 
+.about-interests {
+  margin-top: 72px;
+}
+
+.about-interests > h3 {
+  margin: 0 0 20px;
+  font-family: var(--serif);
+  font-size: 19px;
+}
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.interest-item {
+  min-height: 100px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 22px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.interest-item span {
+  padding-top: 3px;
+  color: var(--green);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.interest-item p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
 .focus {
   padding-bottom: 130px;
 }
@@ -896,6 +939,10 @@ footer .brand-mark {
     gap: 32px;
   }
 
+  .interest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .focus-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -975,6 +1022,14 @@ footer .brand-mark {
 
   .focus-grid {
     grid-template-columns: 1fr;
+  }
+
+  .interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-interests {
+    margin-top: 52px;
   }
 
   .focus-card {
