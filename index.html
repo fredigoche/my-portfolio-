@@ -509,10 +509,60 @@
 
       <section class="contact section" id="contact">
         <div class="contact-card">
-          <p class="eyebrow"><span></span> Contact</p>
-          <h2>Have an idea worth <strong>building?</strong></h2>
-          <p>Let’s discuss how intelligent software and thoughtful engineering can solve it.</p>
-          <a class="button button-primary" href="mailto:nedibard@gmail.com">Let's Talk <span aria-hidden="true">↗</span></a>
+          <div class="contact-layout">
+            <div class="contact-copy">
+              <p class="eyebrow"><span></span> Contact</p>
+              <h2>Have an idea, a project, or an opportunity? <strong>Let's connect and build something meaningful together.</strong></h2>
+              <p class="contact-message">
+                I welcome professional conversations and collaboration around software development, backend systems, and AI-powered solutions.
+              </p>
+
+              <div class="contact-links" aria-label="Professional contact links">
+                <a class="contact-link contact-email" href="mailto:igochefred@gmail.com">
+                  <span class="contact-link-label">Email</span>
+                  <strong>igochefred@gmail.com</strong>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="contact-profile-link" href="https://github.com/fredigoche" target="_blank" rel="noopener noreferrer">
+                  GitHub <span aria-hidden="true">↗</span>
+                </a>
+                <a class="contact-profile-link" href="https://www.linkedin.com/in/fred-igoche" target="_blank" rel="noopener noreferrer">
+                  LinkedIn <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <form
+              class="contact-form"
+              id="contact-form"
+              action="mailto:igochefred@gmail.com"
+              method="post"
+              enctype="text/plain"
+              aria-describedby="contact-form-note"
+            >
+              <h3>Send a message</h3>
+              <div class="contact-form-fields">
+                <div class="form-field">
+                  <label for="contact-name">Your name</label>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" required />
+                </div>
+                <div class="form-field">
+                  <label for="contact-email">Your email</label>
+                  <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required />
+                </div>
+                <div class="form-field form-field-message">
+                  <label for="contact-message">How can I help?</label>
+                  <textarea id="contact-message" name="message" rows="4" maxlength="3000" required></textarea>
+                </div>
+              </div>
+              <button class="button button-contact-submit" type="submit">
+                Open email draft <span aria-hidden="true">↗</span>
+              </button>
+              <p class="contact-form-note" id="contact-form-note">
+                Your email app will open with the message details prefilled. This form does not send data to a server.
+              </p>
+            </form>
+          </div>
         </div>
       </section>
     </main>
@@ -523,6 +573,7 @@
         <span class="brand-name">Friday Fred Igoche</span>
       </a>
       <p>AI Engineer · Software Developer · Problem Solver</p>
+      <a class="footer-email" href="mailto:igochefred@gmail.com">igochefred@gmail.com</a>
     </footer>
 
     <script src="script.js"></script>

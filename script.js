@@ -39,3 +39,19 @@ const sectionObserver = new IntersectionObserver(
 );
 
 sections.forEach((section) => sectionObserver.observe(section));
+
+const contactForm = document.querySelector("#contact-form");
+
+contactForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const formData = new FormData(contactForm);
+  const name = String(formData.get("name") ?? "").trim();
+  const email = String(formData.get("email") ?? "").trim();
+  const message = String(formData.get("message") ?? "").trim();
+  const subject = `Portfolio message from ${name}`;
+  const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+  const mailto = new URLSearchParams({ subject, body });
+
+  window.location.href = `mailto:igochefred@gmail.com?${mailto.toString()}`;
+});
