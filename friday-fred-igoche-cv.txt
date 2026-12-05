@@ -23,10 +23,10 @@ LIONBRIDGE / TELUS INTERNATIONAL | Linguistic Annotator | May 2021 – July 2022
 - Following quality guidelines
 
 EDUCATION & CERTIFICATIONS
-Cloud & DevOps Certification | 2024
-Institution: Not provided
-Certificate details: Not provided
-Certificate image or download: Not provided
+Applied Cloud and DevOps Engineering | 11 October 2024
+Institution: New Vision Institute of Technology
+Credential ID: ACDE-01-00070
+Certificate: https://drive.google.com/file/d/1p73UkWxv-CAC8_PCxc-xM4D-nWdQevlJ/view?usp=drive_link
 
 TECHNICAL TRAINING & LEARNING
 - Python programming training
