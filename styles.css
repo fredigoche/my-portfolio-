@@ -20,7 +20,6 @@
   --shadow: rgba(0, 0, 0, 0.28);
   --ambient-one: rgba(30, 110, 221, 0.22);
   --ambient-two: rgba(34, 211, 238, 0.13);
-  --illustration-mat: #17273a;
   --status-complete: #9de8c1;
   --status-complete-bg: #16382f;
   --status-progress: #f2d18a;
@@ -51,7 +50,6 @@ html[data-theme="light"] {
   --shadow: rgba(19, 35, 29, 0.1);
   --ambient-one: rgba(166, 197, 162, 0.28);
   --ambient-two: rgba(215, 201, 156, 0.22);
-  --illustration-mat: #e8efe7;
   --status-complete: #256344;
   --status-complete-bg: #e4f0e5;
   --status-progress: #805c1c;
@@ -991,46 +989,6 @@ html[data-theme="dark"] .theme-icon-moon {
   box-shadow: 0 16px 34px var(--shadow);
 }
 
-.project-visual {
-  position: relative;
-  height: 190px;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  border-bottom: 1px solid var(--line);
-}
-
-.hospital-visual,
-.patient-visual,
-.translator-visual {
-  background: var(--illustration-mat);
-}
-
-.ascii-visual {
-  background: var(--illustration-mat);
-}
-
-.project-visual svg {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.project-visual-label {
-  position: absolute;
-  right: 12px;
-  bottom: 10px;
-  padding: 5px 8px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  color: var(--ink);
-  background: var(--glass-bg);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
 .project-card-content {
   flex: 1;
   display: flex;
@@ -1771,10 +1729,6 @@ footer .brand-mark {
 
   .project-grid {
     grid-template-columns: 1fr;
-  }
-
-  .project-visual {
-    height: 170px;
   }
 
   .interest-grid {
