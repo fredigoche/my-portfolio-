@@ -94,7 +94,18 @@ export const experiences = [
   },
 ];
 
-export const projects = [
+type PortfolioProject = {
+  name: string;
+  status: string;
+  statusClass: string;
+  description: string;
+  technologies: string[];
+  featuresHeading: string;
+  features: string[];
+  repository?: string;
+};
+
+export const projects: PortfolioProject[] = [
   {
     name: "Hospital Management System",
     status: "Completed",
@@ -110,7 +121,6 @@ export const projects = [
       "PostgreSQL integration",
       "Automated testing",
     ],
-    repository: "https://github.com/fredigoche/hospital-management-system",
   },
   {
     name: "Patient Management System",
@@ -126,7 +136,6 @@ export const projects = [
       "View and search patient records",
       "Update patient information",
     ],
-    repository: "https://github.com/fredigoche/patient-management-system",
   },
   {
     name: "ASCII Art Web",
