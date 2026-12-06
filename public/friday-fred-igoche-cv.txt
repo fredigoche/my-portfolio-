@@ -28,11 +28,11 @@ Institution: New Vision Institute of Technology
 Credential ID: ACDE-01-00070
 Certificate: https://drive.google.com/file/d/1p73UkWxv-CAC8_PCxc-xM4D-nWdQevlJ/view?usp=drive_link
 
-TECHNICAL TRAINING & LEARNING
-- Python programming training
-- Go programming
-- Backend software development
-- Artificial intelligence learning and development
+TECHNICAL DEVELOPMENT
+- Python Programming
+- Go Programming
+- Backend Software Development
+- Artificial Intelligence Learning & Development
 
 TECHNICAL SKILLS
 
