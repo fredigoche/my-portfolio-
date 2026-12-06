@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   ArrowUpRight,
   Award,
@@ -48,10 +49,20 @@ export function PortfolioPage() {
       <main id="main-content" tabIndex={-1}>
         <section className="hero" id="home">
           <div className="hero-copy">
-            <p className="eyebrow">
-              <span aria-hidden="true" />
-              Friday Fred Igoche
-            </p>
+            <div className="hero-identity">
+              <Image
+                className="hero-portrait"
+                src="/friday-fred-igoche.jpg"
+                alt="Portrait of Friday Fred Igoche"
+                width={400}
+                height={400}
+                priority
+              />
+              <p className="eyebrow">
+                <span aria-hidden="true" />
+                Friday Fred Igoche
+              </p>
+            </div>
             <h1>
               AI Engineer Passionate About Building Software That Solves{" "}
               <strong>Real-World Problems.</strong>

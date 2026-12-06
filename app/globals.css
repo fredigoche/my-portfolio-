@@ -302,6 +302,27 @@ html[data-theme="dark"] .theme-icon-moon {
   padding: 76px 0 88px;
 }
 
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.hero-portrait {
+  width: 76px;
+  height: 76px;
+  flex: 0 0 auto;
+  border: 2px solid rgba(var(--accent-rgb), 0.55);
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 8px 24px var(--shadow);
+}
+
+.hero-identity .eyebrow {
+  margin: 0;
+}
+
 .eyebrow {
   display: flex;
   align-items: center;
